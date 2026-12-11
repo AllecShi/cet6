@@ -1,9 +1,9 @@
-/* 六级写作与翻译讲义 — shared runtime: nav, KaTeX, widgets, language diagrams (Dg).
+/* 六级全题型讲义 — shared runtime: nav, KaTeX, widgets, language diagrams (Dg).
    Plain script (no modules, no fetch) so pages work when opened from file://  */
 
 /* ===== Chapter registry: add new chapters here ===== */
 var CHAPTERS = [
-  {n:1, file:'ch1.html', title:'分数构成与提分路线',     desc:'写作、翻译各占多少分，阅卷按什么档次给分，600 / 700 分各需要拿到哪一档'},
+  {n:1, file:'ch1.html', title:'分数构成与提分路线',     desc:'四个部分的分值，写作翻译按什么档次给分，600 / 700 分在听力阅读要错几题以内，六周计划'},
   {n:2, file:'ch2.html', title:'句子基本功',             desc:'五种基本句型、主干与修饰、三类从句、非谓语，以及最常扣分的语法错误'},
   {n:3, file:'ch3.html', title:'写作：题型与结构',       desc:'2019–2026 真题题型统计，三段式骨架，审题与列提纲的固定步骤'},
   {n:4, file:'ch4.html', title:'写作：常用词句与搭配',   desc:'80 个提分句式、12 种高级语法结构、20 个高频动词搭配、15 个话题的词汇搭配与论点句'},
@@ -11,7 +11,11 @@ var CHAPTERS = [
   {n:6, file:'ch6.html', title:'翻译：七个核心技巧',     desc:'找主干、拆分与合并、语序调整、增译与省译、词性转换、被动与无主句'},
   {n:7, file:'ch7.html', title:'翻译：主题词汇与句型',   desc:'常考中文结构的固定译法、数字写法，节日饮食艺术、经济科技生态等话题词汇'},
   {n:8, file:'ch8.html', title:'翻译：历年真题精讲',     desc:'2019–2026 每套翻译原文、难点拆解与参考译文'},
-  {n:9, file:'ch9.html', title:'易错点与考前清单',       desc:'写作与翻译的高频失分点、考场时间分配、交卷前自查'}
+  {n:9, file:'ch9.html', title:'听力：题型与解题技巧',   desc:'三类听力的分值，预读—听记—速选，九类信号词，真题中的同义改写与五种干扰项'},
+  {n:10, file:'ch10.html', title:'听力：精听训练与高频词', desc:'连读、弱读、失去爆破等语音现象，精听四步法，六大场景高频词与常见替换'},
+  {n:11, file:'ch11.html', title:'阅读：三种题型的解法', desc:'倒序做题与时间分配，选词填空看词性，长篇匹配找同义改写，仔细阅读排除六种干扰项'},
+  {n:12, file:'ch12.html', title:'阅读：长难句与同义替换', desc:'长难句三步拆解、五种常见结构，真题中的同义替换对、态度词与学术动词'},
+  {n:13, file:'ch13.html', title:'易错点与考前清单',     desc:'写作、翻译、听力、阅读各十个失分点，交卷前自查清单，考前一周安排'}
 ];
 
 var SVGNS = 'http://www.w3.org/2000/svg';
@@ -180,7 +184,7 @@ function initPage(chNum){
   if (!side){ side = document.createElement('nav'); layout.insertBefore(side, layout.firstChild); }
   side.className = 'sidebar'; side.setAttribute('aria-label', '目录');
   var hs = document.querySelectorAll('article h2[id]');
-  var html = '<div class="sb-book">大学英语六级 · 写作与翻译自学讲义</div><a class="sb-title" href="index.html">六级讲义</a>' +
+  var html = '<div class="sb-book">大学英语六级 · 全题型自学讲义</div><a class="sb-title" href="index.html">六级讲义</a>' +
     '<a class="sb-home' + (chNum === 0 ? ' on' : '') + '" href="index.html">首页 · 学习路线</a><div class="sb-group-t">章节</div><ol>';
   CHAPTERS.forEach(function(c){
     var cur = c.n === chNum;
