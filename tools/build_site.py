@@ -1,4 +1,4 @@
-"""Build the online lecture site (ch1..ch13.html; index.html is hand-written) from the TeX sources.
+"""Build the online lecture site (ch1..ch14.html; index.html is hand-written) from the TeX sources.
 TikZ pictures are compiled once into figs.pdf and split into SVGs (img/figs/fNNN.svg).
 usage: python -I tools/build_site.py [--nofigs]"""
 import os, re, sys, subprocess, html, shutil, hashlib
@@ -9,10 +9,11 @@ BUILD = os.path.join(ROOT, '.build', 'figs')
 VER = '20261211b'
 CHAPTERS = [(1, 'tex/ch1.tex'), (2, 'tex/ch2.tex'), (3, 'writing/ch3.tex'), (4, 'writing/ch4.tex'), (5, 'writing/ch5.tex'),
             (6, 'translation/ch6.tex'), (7, 'translation/ch7.tex'), (8, 'translation/ch8.tex'),
-            (9, 'listening/ch9.tex'), (10, 'listening/ch10.tex'), (11, 'reading/ch11.tex'), (12, 'reading/ch12.tex'), (13, 'tex/ch13.tex')]
+            (9, 'listening/ch9.tex'), (10, 'listening/ch10.tex'), (11, 'reading/ch11.tex'), (12, 'reading/ch12.tex'), (13, 'tex/ch13.tex'), (14, 'papers/ch14.tex')]
 
 def read(rel):
     s = open(os.path.join(ROOT, rel), encoding='utf-8').read()
+    s = re.sub(r'\\needspace\{[^}]*\}', '', s)
     s = re.sub(r'(?<!\\)%.*', '', s)                      # comments
     return re.sub(r'\\input\{([^}]*)\}', lambda m: read(m.group(1)), s)
 
@@ -231,10 +232,10 @@ def block(s, ch):
             tag = 'ol' if env == 'enumerate' else 'ul'
             attr = ' type="A"' if (o and 'Alph' in o) else (' class="check"' if (o and 'ding' in o) else '')
             out.append('<%s%s>%s</%s>' % (tag, attr, ''.join('<li>%s</li>' % re.sub(r'(<br>\s*)+$', '', block(x, ch).replace('<p>', '').replace('</p>', '<br>').strip()) for x in items), tag))
-        elif env in ('tabularx', 'tabular', 'longtable'):
+        elif env in ('tabularx', 'tabular', 'longtable', 'xltabular'):
             # strip width / column spec args
             j = 0
-            if env == 'tabularx': _, j = group(inner, inner.index('{'))
+            if env in ('tabularx', 'xltabular'): _, j = group(inner, inner.index('{'))
             _, j = group(inner, inner.index('{', j))
             out.append(table(inner[j:]))
         elif env == 'center':
@@ -274,7 +275,7 @@ PAGE = '''<!doctype html>
 </body>
 </html>
 '''
-PART = {1: '基础篇', 2: '基础篇', 3: '写作篇', 4: '写作篇', 5: '写作篇', 6: '翻译篇', 7: '翻译篇', 8: '翻译篇', 9: '听力篇', 10: '听力篇', 11: '阅读篇', 12: '阅读篇', 13: '冲刺篇'}
+PART = {1: '基础篇', 2: '基础篇', 3: '写作篇', 4: '写作篇', 5: '写作篇', 6: '翻译篇', 7: '翻译篇', 8: '翻译篇', 9: '听力篇', 10: '听力篇', 11: '阅读篇', 12: '阅读篇', 13: '冲刺篇', 14: '词汇篇'}
 
 def main():
     docs = []

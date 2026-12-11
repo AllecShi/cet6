@@ -10,9 +10,9 @@
 xelatex -output-directory=.build cet6讲义.tex   # 运行两次，生成目录和交叉引用
 ```
 
-成品：`cet6讲义.pdf`（根目录）。
+成品：`cet6讲义.pdf`（根目录）。第 14 章的笔记改 `papers/notes/年份.txt`，先运行 `python -I tools/gen_vocab.py` 再编译。
 
-网页：`python -I tools/build_site.py` 由同一份 TeX 生成 `ch1.html`–`ch13.html`，TikZ 图编译为 `img/figs/*.svg`；`index.html`、`assets/`（样式与脚本，沿用模电讲义的版式）为手写。GitHub Pages 从 `main` 分支根目录发布。需要 MiKTeX / TeX Live 的 ctex、tcolorbox、tikz、ulem、pifont 宏包，中文字体宋体（SimSun），英文字体 Times New Roman。
+网页：`python -I tools/build_site.py` 由同一份 TeX 生成 `ch1.html`–`ch14.html`，TikZ 图编译为 `img/figs/*.svg`；`index.html`、`assets/`（样式与脚本，沿用模电讲义的版式）为手写。GitHub Pages 从 `main` 分支根目录发布。需要 MiKTeX / TeX Live 的 ctex、tcolorbox、tikz、ulem、pifont 宏包，中文字体宋体（SimSun），英文字体 Times New Roman。
 
 ## 目录结构
 
@@ -35,6 +35,9 @@ listening/              听力篇
 reading/                阅读篇
   ch11.tex              三种题型的解法
   ch12.tex              长难句与同义替换
+papers/                 词汇篇
+  ch14.tex              逐套真题词汇笔记（导言）
+  notes/                每年一个笔记源文件（纯文本），由 tools/gen_vocab.py 生成 2019.tex … 2026.tex
 skills/cet-skill/       开源技能 cet-skill（MIT 许可）的本地副本，自评表维度参考自此
 tools/                  辅助脚本（真题提取、字数统计、PDF 预览）
 CET6试卷/               原始真题 PDF 与音频（不随讲义分发）
@@ -57,6 +60,7 @@ CET6试卷/               原始真题 PDF 与音频（不随讲义分发）
 | 阅读篇 | 11 | 倒序做题与时间分配、选词填空、长篇匹配、仔细阅读的步骤与六种干扰项 |
 | | 12 | 长难句三步拆解、五种结构、真题同义替换对、态度词与学术动词 |
 | 冲刺篇 | 13 | 写作、翻译、听力、阅读各十个失分点、拼写、自查清单、自评表、考前一周安排 |
+| 词汇篇 | 14 | 逐套真题词汇笔记：话题、选词填空按词性分组、阅读核心词与原文搭配、短语、熟词僻义、翻译、易错提醒 |
 
 ## 资料来源
 
@@ -65,4 +69,5 @@ CET6试卷/               原始真题 PDF 与音频（不随讲义分发）
 - 听力原文与阅读答案：第 9–12 章例题的录音原文、答案和“题干 ↔ 原文”对应以真题解析册为准，只摘录短句，逐句对照原页核对。
 - 评分标准：全国大学英语四、六级考试委员会公布的写作、翻译评分原则。
 - 自评表维度：[Liuxiangjian-ai/cet-skill](https://github.com/Liuxiangjian-ai/cet-skill)（MIT）。
+- 词汇笔记：第 14 章的“原文搭配”摘自真题原文的短语；释义、搭配说明和易错提醒为自行整理。
 - 讲解、示意图、提纲、范文、参考译文、听力与阅读的方法总结均为本讲义自行编写，不是官方答案。

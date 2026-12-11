@@ -1,0 +1,271 @@
+@ 2022.6 1
+~ 选词填空 | 巴斯城：罗马人建的温泉之城
+~ 长篇匹配 | 医生在线看诊：孟加拉国的远程医疗
+~ 仔细阅读一 | 美国名校被批太精英、太昂贵
+~ 仔细阅读二 | 为什么有人不相信气候变化
+# 选词填空
+extract | n. | 提取物；摘录
+offspring | n. | 后代
+remedy | n. | 疗法，补救
+constructed | v. | 建造
+designates | v. | 指定，把……定为（designate … as a World Heritage Site）
+flocked | v. | 成群涌向（flock to）
+incorporates | v. | 包含，融入
+sneaked | v. | 偷偷进入
+legitimate | adj. | 合理的，合法的
+natural | adj. | 天然的（natural hot springs）
+previous | adj. | 之前的
+versatile | adj. | 多才多艺的；用途广泛的
+aesthetically | adv. | 审美上
+principally | adv. | 主要地
+rhetorically | adv. | 修辞上；反问地
+# 核心词汇
+spa | n. | 矿泉疗养地 | the spas
+eczema | n. | 湿疹 | dealing with eczema
+unqualified | adj. | 无资质的 | unqualified village doctors
+colloquial | adj. | 口语的 | a colloquial…
+makeshift | adj. | 临时凑合的 | set up a makeshift…
+live-streamed | adj. | 网络直播的 | live-streamed
+postnatal | adj. | 产后的 | recognizing postnatal…
+endowment | n. | 捐赠基金 | built endowments from donations by alumni
+spur | v. | 刺激，推动 | spurring innovation
+internalize | v. | 内化 | the worldview and ideologies we have internalized
+unbound | adj. | 不受约束的 | unbound by…
+# 短语搭配
+under fire | 受到抨击 | are under fire for being too elite and too expensive
+flock to | 成群前往
+in the hands of a few | 掌握在少数人手中 | lies in the hands of a few
+# 熟词僻义
+reception | 接待 | （手机）信号 | reception
+! offspring 单复数同形，不加 s。
+! versatile 拼写：ver-sa-tile。
+
+@ 2022.6 2
+~ 选词填空 | 善待自己：自我同情的好处
+~ 长篇匹配 | 拯救地球：人与森林的关系
+~ 仔细阅读一 | 用人工智能作曲
+~ 仔细阅读二 | 学者不一定是合格的科学传播者
+# 选词填空
+compassion | n. | 同情（self-compassion 自我同情）
+correlation | n. | 相关性
+insulation | n. | 隔绝，绝缘
+boost | v. | 提高
+signify | v. | 表示，意味着
+surpass | v. | 超过
+cognitive | adj. | 认知的
+connected | adj. | 有联系的
+fascinated | adj. | 着迷的（be fascinated by）
+lavish | adj. | 慷慨的，大量的
+prone | adj. | 易于……的（be prone to）
+recurrent | adj. | 反复发生的
+adversely | adv. | 不利地（adversely affect）
+amiably | adv. | 友好地
+indignantly | adv. | 愤怒地
+# 核心词汇
+flexibly | adv. | 灵活地 | a heart that can respond flexibly to…
+brutal | adj. | 残酷的 | one of brutal…
+biosphere | n. | 生物圈 | had on the biosphere
+replenish | v. | 补充 | they could be replenished
+erosion | n. | 侵蚀 | against soil erosion and landslides
+fungi | n. | 真菌（fungus 的复数） | of roots and fungi
+whirlpool | n. | 漩涡 | drawn into the whirlpool of…
+humanness | n. | 人性 | lacks humanness
+depreciate | v. | 贬低，贬值 | It will depreciate…
+communicator | n. | 传播者 | a qualified science communicator
+# 短语搭配
+in the long view | 从长远看 | In the long view
+deus ex machina | 解围之神（天降的救星）
+writer's block | 文思枯竭 | be hit with writer's block
+keep abreast of | 跟上，了解最新情况 | keep abreast of…
+# 熟词僻义
+abreast | 并排 | 跟上（keep abreast of） | keep abreast of…
+! prone to 的 to 是介词：be prone to mistakes。
+! fungus 复数 fungi，类似 stimulus → stimuli。
+
+@ 2022.6 3
+? 2022 年 6 月全国只考了两套阅读，本套阅读与前两套相同（顺序不同），这里只列翻译。
+
+@ 2022.9 1
+~ 选词填空 | 旅鸽是怎样灭绝的
+~ 长篇匹配 | 编程能算外语吗
+~ 仔细阅读一 | 各国如何监管数据与隐私
+~ 仔细阅读二 | 传统旅游方式是否已过时
+# 选词填空
+delicacy | n. | 美味佳肴
+estimates | n. | 估计
+excerpts | n. | 摘录
+plazas | n. | 广场
+refuge | n. | 避难所
+specimen | n. | 标本
+tracts | n. | 大片（土地）（tracts of forest）
+expired | v. | 到期；死亡
+hatched | v. | 孵化
+depleted | adj. | 耗尽的
+edible | adj. | 可食用的
+infinite | adj. | 无限的
+robust | adj. | 强健的
+unprecedented | adj. | 前所未有的
+vulnerable | adj. | 脆弱的
+# 核心词汇
+extinct | adj. | 灭绝的 | The now extinct passenger pigeon
+dubious | adj. | 不光彩的，可疑的 | has the dubious honor of…
+sought-after | adj. | 受欢迎的 | an increasingly sought-after skill
+forgo | v. | 放弃 | allowing students to forgo…
+de facto | adj. | 事实上的 | the de facto…
+citizenry | n. | 全体公民 | data on the Chinese citizenry
+monopolize | v. | 垄断 | attempts to monopolize…
+antagonism | n. | 敌意 | Antagonism…
+equitably | adv. | 公平地 | allocate these benefits equitably
+uninformed | adj. | 不了解情况的 | travelers being uninformed
+# 短语搭配
+confront … head-on | 正面应对 | confront it head-on
+overstay one's welcome | 呆得太久而惹人厌 | traditional tourism has overstayed its welcome
+be doomed to failure | 注定失败 | are doomed to failure
+# 熟词僻义
+honor | 荣誉 | （讽刺地说）“殊荣” | the dubious honor of being…
+! unprecedented 拼写：un-pre-ce-dent-ed。
+! forgo（放弃）与 forego（在前）常被混用，“放弃”优先写 forgo。
+
+@ 2022.9 2
+? 2022 年 9 月全国只考了一套听力和一套阅读，本套听力、阅读与第 1 套相同，这里只列翻译。
+
+@ 2022.9 3
+? 2022 年 9 月全国只考了一套听力和一套阅读，本套听力、阅读与第 1 套相同，这里只列翻译。
+
+@ 2022.12 1
+~ 选词填空 | 一位美国教师对校园安全的恐惧
+~ 长篇匹配 | 七天在七大洲跑七场马拉松
+~ 仔细阅读一 | 把自我价值和工作成就绑在一起的代价
+~ 仔细阅读二 | 土地退化与发展中国家的困境
+# 选词填空
+access | n. | 获得（的机会）（have access to）
+dedication | n. | 奉献
+network | n. | 网络
+escorted | v. | 护送（be escorted away）
+froze | v. | 僵住（freeze 的过去式）
+stifled | v. | 压抑
+struck | v. | 袭来（crisis struck）
+apparent | adj. | 明显的
+incredible | adj. | 难以置信的
+indignant | adj. | 愤慨的
+overriding | adj. | 最重要的；压倒一切的
+terrifying | adj. | 可怕的
+barely | adv. | 几乎不
+peacefully | adv. | 平静地
+presumably | adv. | 大概
+# 核心词汇
+schizophrenic | n. | 精神分裂症患者 | turned out to be a schizophrenic
+rattled | adj. | 慌乱的，心神不宁的 | I was rattled
+arctic | adj. | 北极的；极冷的 | the penetrating arctic wind
+hypothermia | n. | 体温过低 | the risk of hypothermia
+windchill | n. | 风寒（指数） | with a windchill of…
+over-exertion | n. | 用力过度 | Over-exertion…
+self-worth | n. | 自我价值 | associate their self-worth with their work
+worthlessness | n. | 无价值感 | feelings of shame and worthlessness
+deplete | v. | 耗尽 | It depletes…
+degradation | n. | 退化 | Degradation of the world's natural resources
+outpace | v. | 超过 | is rapidly outpacing the planet's ability to…
+uninhabitable | adj. | 不适宜居住的 | almost uninhabitable
+# 短语搭配
+press charges | 起诉
+shake the sense that | 摆脱……的感觉 | I couldn't shake the sense that…
+at all costs | 不惜一切代价 | succeed at all costs
+catch up with | 赶上 | cannot catch up with…
+# 熟词僻义
+penetrating | 穿透的 | 刺骨的（风） | the penetrating arctic wind
+shake | 摇动 | 摆脱（感觉、念头） | I couldn't shake the sense that…
+! hypothermia（体温过低）：hypo- 表示“低于”，hyper- 表示“高于”。
+! presumably（大概）不等于 presume（假定）的副词“假定地”，它表示“很可能”。
+
+@ 2022.12 2
+~ 选词填空 | 苹果公司的全球战略与核心能力
+~ 长篇匹配 | 对大自然的恐惧：保护工作的新威胁
+~ 仔细阅读一 | 免除学生贷款能否刺激经济
+~ 仔细阅读二 | 幼儿看屏幕：父母该不该陪着看
+# 选词填空
+clusters | n. | 集群（industrial clusters）
+instances | n. | 实例
+revenues | n. | 收入
+ship | v. | 运送
+exploiting | v. | 利用
+reproduced | v. | 复制
+safeguarding | v. | 保护
+transcend | v. | 超越
+undergoing | v. | 经历
+rehabilitated | v. | 恢复，修复
+aesthetic | adj. | 审美的（functional and aesthetic design）
+appropriate | adj. | 适当的
+competitive | adj. | 竞争的（competitive advantage 竞争优势）
+fiscal | adj. | 财政的
+strategic | adj. | 战略的
+# 核心词汇
+leverage | v. | 利用 | leverage and exploit its…
+privatize | v. | 私有化 | privatizing their state telecoms
+deregulate | v. | 放松管制 | deregulating…
+bulldoze | v. | 用推土机推平 | The corporation that wants to bulldoze…
+dystopia | n. | 反乌托邦，绝望的世界 | a cold, empty dystopia
+amnesia | n. | 遗忘症 | environmental generational amnesia
+hospitable | adj. | 宜居的；好客的 | less hospitable
+worrisome | adj. | 令人担忧的 | becoming more worrisome
+subsidize | v. | 补贴 | will be subsidizing…
+underprivileged | adj. | 贫困的，弱势的 | the underprivileged
+preschooler | n. | 学龄前儿童 | For preschoolers…
+# 短语搭配
+competitive advantage | 竞争优势 | a worldwide competitive advantage
+with respect to | 关于 | particularly with respect to its ability to…
+cling to | 坚持，紧抓 | one rule that most parents cling to
+student loan debt | 学生贷款债务 | forgiving student loan debt
+# 熟词僻义
+forgive | 原谅 | 免除（债务） | forgiving student loan debt
+ship | 船 | 发货，推出（产品） | （选词填空）
+! strategic 拼写：stra-te-gic，不要写成 stragical。
+! fiscal（财政的）与 physical（身体的）读音相近。
+
+@ 2022.12 3
+~ 选词填空 | 美国大学如何减少碳排放、实现碳中和
+~ 长篇匹配 | 古典音乐如何吸引新观众又不疏远老听众
+~ 仔细阅读一 | 端粒与衰老：生活方式影响健康
+~ 仔细阅读二 | 意外发现能分解塑料瓶的酶
+# 选词填空
+access | n. | 获得的机会
+consumption | n. | 消耗（energy consumption）
+duplications | n. | 重复
+investments | n. | 投资
+reductions | n. | 减少（emission reductions 减排）
+replacement | n. | 替换
+surplus | n. | 过剩
+void | n. | 空白
+contrive | v. | 设法做到；策划
+mobilized | v. | 动员
+released | v. | 释放，发布
+slash | v. | 大幅削减（slash emissions）
+abandoned | adj. | 被遗弃的
+negligent | adj. | 疏忽的
+neutral | adj. | 中性的（carbon neutral 碳中和的）
+# 核心词汇
+power plant | n. | 发电厂 | operate their own power plants
+discordant | adj. | 不和谐的 | its discordant…
+unorthodox | adj. | 非正统的 | unorthodox choreography
+choreography | n. | 编舞 | unorthodox choreography
+storied | adj. | 有名的，历史悠久的 | America's most storied…
+highbrow | adj. | 高雅的，阳春白雪的 | "highbrow"
+mannerism | n. | 习惯性的言行 | the mannerisms…
+stuffiness | n. | 刻板，拘谨 | the stuffiness…
+pretension | n. | 自命不凡 | an abandoning of pretension
+snooty | adj. | 傲慢的 | very snooty…
+encore | n. | 返场演出 | perform encores
+subtitles | n. | 字幕 | first instituted subtitles
+telomere | n. | 端粒（染色体末端的结构） | telomeres can actually lengthen
+chromosome | n. | 染色体 | the ends of the chromosomes
+enzyme | n. | 酶 | an enzyme that breaks down plastic drinks bottles
+# 短语搭配
+carbon neutral | 碳中和的
+old guard | 保守派，老一辈支持者 | without alienating old guard
+before one's time | 未到时候，过早 | looks old before her time
+break down | 分解 | breaks down plastic drinks bottles
+by accident | 偶然 | created by accident
+# 熟词僻义
+institute | 研究所（名词） | 设立，实行（动词） | first instituted subtitles
+void | 无效的（形容词） | 空白，空缺（名词） | （选词填空）
+! surplus（过剩）的反义词是 deficit（不足）。
+! enzyme 发音 /ˈenzaɪm/，不要读成 en-zy-me。

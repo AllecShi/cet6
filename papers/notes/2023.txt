@@ -1,0 +1,322 @@
+@ 2023.3 1
+~ 选词填空 | 人类会因何灭绝：博斯特罗姆论生存风险
+~ 长篇匹配 | 旧金山：美国经济不平等的缩影
+~ 仔细阅读一 | “饮食多样化”的建议可能让人吃得更多
+~ 仔细阅读二 | 动物也能判断“相同”与“不同”
+# 选词填空
+advocate | n. | 倡导者（a longtime advocate of…）
+evaporation | n. | 蒸发
+extinction | n. | 灭绝
+scenario | n. | 设想的情况，场景
+species | n. | 物种（单复数同形）
+variety | n. | 多样
+arise | v. | 出现
+encounter | v. | 遇到
+emphasized | v. | 强调
+posed | v. | 造成（pose a threat / risk to）
+essential | adj. | 必要的
+obscure | adj. | 晦涩的；不知名的
+particular | adj. | 特定的
+severely | adv. | 严重地
+shrewdly | adv. | 精明地
+# 核心词汇
+unthinkable | adj. | 不可想象的 | Unthinkable as it may be
+asteroid | n. | 小行星 | to worry about asteroids
+luddite | n. | 反对新技术的人 | Bostrom is no luddite
+transhumanism | n. | 超人类主义（主张用科技增强人类）
+outlast | v. | 比……活得长 | make sure we outlast the…
+metaphor | n. | 隐喻，缩影 | One Huge Metaphor for Economic Inequality
+desirability | n. | 吸引力，值得拥有 | the growing desirability of…
+nutritionist | n. | 营养学家 | the way nutritionists…
+unprocessed | adj. | 未加工的 | whole, unprocessed foods
+overeat | v. | 吃得过多 | until they overeat
+inference | n. | 推断 | The ability to make inferences
+duckling | n. | 小鸭 | newborn ducklings
+intricacy | n. | 复杂细节 | intricacies…
+# 短语搭配
+pose a threat to | 对……构成威胁
+call on … to | 号召……做 | calling on officials to punish those who…
+make inferences from | 从……做出推断 | make inferences from same and different
+a well-balanced diet | 均衡的饮食
+# 熟词僻义
+fog | 雾 | （旧金山标志性的）海雾 | The fog still chills…
+! species 单复数同形：one species / many species。
+! obscure 既可指“晦涩难懂的”，也可指“鲜为人知的”。
+
+@ 2023.3 2
+? 2023 年 3 月全国只考了一套阅读，本套阅读与第 1 套相同，这里只列翻译。
+
+@ 2023.3 3
+? 2023 年 3 月全国只考了一套阅读，本套阅读与第 1 套相同，这里只列翻译。
+
+@ 2023.6 1
+~ 选词填空 | 狗到底有多聪明
+~ 长篇匹配 | 感恩的力量
+~ 仔细阅读一 | 技术从来不是中立的工具：算法与推荐
+~ 仔细阅读二 | 自然拼读法是最好的阅读教学法
+# 选词填空
+domain | n. | 领域
+pledge | n. | 承诺，保证
+volume | n. | 量；音量
+affirmed | v. | 证实，肯定
+differentiate | v. | 区分（differentiate A from B）
+outperformed | v. | 表现优于
+prove | v. | 证明
+surpass | v. | 超过
+distinct | adj. | 明显不同的
+formidable | adj. | 令人惊叹的，难对付的
+overstated | adj. | 被夸大的
+prospective | adj. | 可能的，未来的（prospective students 准学生）
+approximately | adv. | 大约
+completely | adv. | 完全地
+previously | adv. | 先前
+# 核心词汇
+carnivore | n. | 食肉动物 | among the more intelligent carnivores
+gratitude | n. | 感激；gratefulness 同义 | The lifesaving power of gratitude
+resentment | n. | 怨恨 | resentment and lamentation
+lamentation | n. | 悲叹 | resentment and lamentation
+reciprocate | v. | 回报 | more likely to reciprocate
+ulterior | adj. | 别有用心的 | some ulterior motive
+indebtedness | n. | 亏欠感 | a sense of indebtedness
+benefaction | n. | 恩惠 | reflecting on benefactions
+nourishing | adj. | 滋养的 | the healthiest and most nourishing…
+intermediary | n. | 中介 | increasingly prevalent intermediaries
+unanticipated | adj. | 意料之外的 | in a new and unanticipated way
+phonics | n. | 自然拼读法 | Phonics, which involves sounding out words syllable by syllable
+syllable | n. | 音节 | syllable by syllable
+osmosis | n. | 潜移默化 | learned to read through osmosis
+# 短语搭配
+to name a few | 仅举几例
+sound out | 逐个读出（音节） | sounding out words syllable by syllable
+give rise to | 引起 | can give rise to a sense of indebtedness
+ulterior motive | 不可告人的动机
+# 熟词僻义
+ends | 结尾 | 目的 | a neutral tool for achieving human ends
+war | 战争 | 争论（the reading wars） | the "reading wars"
+! differentiate A from B（区分 A 和 B），介词用 from。
+! prospective（未来的）≠ perspective（视角）。
+
+@ 2023.6 2
+~ 选词填空 | 吃饱了为什么还想吃甜点
+~ 长篇匹配 | 追求完美的问题
+~ 仔细阅读一 | 针对儿童的广告与消费主义
+~ 仔细阅读二 | 职场监控的利与弊
+# 选词填空
+attributes | n. | 属性，特征
+conservation | n. | 保护；保存（energy conservation）
+mortality | n. | 死亡率
+odds | n. | 可能性
+plights | n. | 困境
+comprised | v. | 组成，构成（be comprised of）
+conceded | v. | 承认
+indulging | v. | 沉溺，纵情享受（indulge in）
+diminishing | adj. | 递减的（diminishing returns 收益递减）
+inclined | adj. | 倾向于（be inclined to do）
+innumerable | adj. | 无数的
+regulatory | adj. | 监管的
+unmatchable | adj. | 无可匹敌的
+far | adv. | 远远地（far more）
+still | adv. | 仍然
+# 核心词汇
+insatiable | adj. | 永不满足的 | insatiable…
+perfectionism | n. | 完美主义；perfectionist 完美主义者 | What's more, perfectionism…
+maladaptive | adj. | 适应不良的 | In maladaptive perfectionism…
+estranged | adj. | 疏远的 | Relationships become estranged
+devalue | v. | 贬低 | tend to devalue their…
+pathological | adj. | 病态的 | from a pathological…
+inevitability | n. | 必然性 | the inevitability of…
+obsessively | adv. | 过度地 | protect our children obsessively
+scrutinize | v. | 仔细审查 | we scrutinize…
+consumerism | n. | 消费主义 | cradle-to-grave consumerism
+all-pervasive | adj. | 无处不在的 | an all-pervasive…
+dehumanizing | adj. | 使丧失人性的 | the inherent dehumanizing effect
+intrusive | adj. | 侵扰性的 | this may sound intrusive
+exponent | n. | 支持者，倡导者 | While this may sound intrusive, exponents…
+biometrics | n. | 生物特征数据 | biometrics
+# 短语搭配
+pester power | 孩子缠着父母买东西的“纠缠力” | "pester power"
+cradle-to-grave | 从生到死的 | cradle-to-grave consumerism
+move on | 向前看，放下 | forget the setback and move on
+a breach of | 违反 | a breach of freedom of speech
+# 熟词僻义
+exponent | 指数 | 倡导者 | exponents argue that it can also protect…
+! be comprised of 在正式写作中有争议，更稳妥的写法是 consist of / be composed of。
+! diminishing returns（收益递减）是固定搭配。
+
+@ 2023.6 3
+~ 选词填空 | 自我评价与他人评价的人格差异
+~ 长篇匹配 | 为什么我们需要小型学院
+~ 仔细阅读一 | 疫情期间更爱吃垃圾食品的原因
+~ 仔细阅读二 | 人类儿童为何“过度模仿”，黑猩猩却不会
+# 选词填空
+assessment | n. | 评估
+cues | n. | 线索，暗示
+discrepancy | n. | 差异，不一致
+probes | n. | 探查；探针
+symptoms | n. | 症状
+activated | v. | 激活
+articulates | v. | 清楚表达
+deny | v. | 否认
+recall | v. | 回忆
+terminate | v. | 终止
+consecutive | adj. | 连续的（three consecutive days）
+random | adj. | 随机的
+saturated | adj. | 饱和的
+probably | adv. | 可能
+relatively | adv. | 相对地
+# 核心词汇
+agreeableness | n. | 宜人性（“大五人格”之一） | much smaller for agreeableness
+rebirth | n. | 复兴 | the rebirth of smallness
+exemplify | v. | 是……的典型 | all exemplify…
+posh | adj. | 豪华的，上流的 | posh…
+atypical | adj. | 非典型的 | atypical…
+snack on | v. | 以……为零食 | snacking on junk food
+anthropologist | n. | 人类学家 | cognitive scientists and anthropologists
+colonize | v. | 移居，遍布 | humans have colonized every…
+slavishly | adv. | 盲目地 | children slavishly imitated every…
+nonconformity | n. | 不墨守成规 | embrace nonconformity
+# 短语搭配
+think outside the box | 跳出思维定式 | think outside the box
+thorny problems | 棘手的问题 | innovating solutions to thorny problems
+junk food | 垃圾食品
+# 熟词僻义
+brew | 酿造 | 酒吧（brew pubs 自酿酒吧） | brew pubs
+! consecutive（连续的）与 consequent（随之发生的）不同。
+! discrepancy between A and B（A 与 B 之间的差异）。
+
+@ 2023.12 1
+~ 选词填空 | 沙漠并不是看上去那样毫无生机
+~ 长篇匹配 | 非洲国家的农业需要更聪明的做法
+~ 仔细阅读一 | 工资增长为何远远落后于生产率
+~ 仔细阅读二 | 学术期刊编辑中的性别失衡
+# 选词填空
+extremes | n. | 极端（temperature extremes）
+fractions | n. | 小部分（a fraction of）
+parasites | n. | 寄生虫
+sprinkle | v. | 撒，点缀
+steer | v. | 引导，驾驶
+stimulate | v. | 刺激
+apt | adj. | 恰当的；易于……的（be apt to do）
+burning | adj. | 炙热的
+flat | adj. | 平坦的
+overflowing | adj. | 充满的
+sturdy | adj. | 结实的
+synonymous | adj. | 等同的（be synonymous with）
+unique | adj. | 独特的
+probably | adv. | 可能
+sparingly | adv. | 节省地，少量地
+# 核心词汇
+deceiving | adj. | 有欺骗性的 | The desert is deceiving.
+barren | adj. | 贫瘠的 | lifeless, barren, and bone-dry
+wide-brimmed | adj. | 宽边的 | wear the wide-brimmed…
+unpaved | adj. | 未铺砌的 | the network of unpaved roads
+subsidise | v. | 补贴 | in order to subsidise…
+fertiliser | n. | 化肥 | getting small farmers to use fertiliser
+sorghum | n. | 高粱 | Improved varieties of sorghum
+propagation | n. | 宣传，传播 | the relentless propagation of…
+relentless | adj. | 不懈的 | the relentless propagation
+unerring | adj. | 准确无误的 | the unerring judgment of…
+lag | v. | 落后 | wages have lagged far behind
+antidote | n. | 解药，矫正办法 | would provide an antidote
+disheartening | adj. | 令人沮丧的 | makes for disheartening reading
+overrepresented | adj. | 占比过高的 | are overrepresented
+# 短语搭配
+at first glance | 乍一看 | At first glance it looks lifeless
+bone-dry | 干透的 | lifeless, barren, and bone-dry
+lag far behind | 远远落后 | wages have lagged far behind
+make for | 导致，造成 | makes for disheartening reading
+# 熟词僻义
+reading | 阅读 | 读物 | makes for disheartening reading
+! synonymous with 中介词用 with。
+! fertiliser 英式；fertilizer 美式。
+
+@ 2023.12 2
+~ 选词填空 | 大脑如何处理表达恐惧与可能性的语言
+~ 长篇匹配 | 寻宝热：沉船打捞与海洋考古
+~ 仔细阅读一 | 四年半不上网的生活
+~ 仔细阅读二 | 竞争是学来的还是天生的
+# 选词填空
+discourse | n. | 话语，论述
+manuscript | n. | 手稿
+marvels | n. | 奇迹
+remnants | n. | 残余
+scenarios | n. | 情景
+uncertainty | n. | 不确定性
+activated | v. | 激活
+aggravated | v. | 加重
+ascertain | v. | 查明
+differentiate | v. | 区分
+evokes | v. | 唤起
+inhibit | v. | 抑制
+deliberate | adj. | 故意的；深思熟虑的
+speculative | adj. | 推测的，投机的
+unanimous | adj. | 一致的
+# 核心词汇
+exemplify | v. | 例证 | exemplifies…
+legendary | adj. | 传奇的 | most legendary attractions lie unseen
+wedged | adj. | 被楔入的，卡住的 | wedged under…
+seabed | n. | 海床 | renders the seabed more accessible
+salvor | n. | 打捞人员 | a tide of salvors
+excavate | v. | 发掘 | carefully excavates…
+contemptuous | adj. | 轻蔑的 | equally contemptuous…
+digital detox | n. | 数字戒断 | digital detox
+troll | n. | 网络喷子 | keeping the trolls…
+metaverse | n. | 元宇宙 | championing the metaverse
+illusory | adj. | 虚幻的 | still quite illusory
+brutish | adj. | 野蛮的 | "nasty, brutish, and short"
+incur | v. | 招致 | without incurring…
+# 短语搭配
+get by | 过活，应付 | Could you get by without using the internet…
+piece together | 拼凑出 | piecing together…
+survival of the fittest | 适者生存
+be in disagreement | 意见不一 | have long been in disagreement
+# 熟词僻义
+champion | 冠军 | 支持，倡导（动词） | championing the metaverse
+render | 渲染 | 使变得 | renders the seabed more accessible
+! unanimous（一致同意的）拼写：u-nan-i-mous。
+! speculative 的动词 speculate（推测；投机）。
+
+@ 2023.12 3
+~ 选词填空 | 城市设计应鼓励人们走路和运动
+~ 长篇匹配 | 学外语能预防痴呆吗
+~ 仔细阅读一 | 研究者应该向公众传播研究成果
+~ 仔细阅读二 | 秋天的蜘蛛：被误解的物种
+# 选词填空
+correlation | n. | 相关性
+equity | n. | 公平
+longevity | n. | 长寿
+sprawl | n. | （城市）无序扩张
+vicinity | n. | 附近（in the vicinity of）
+deter | v. | 阻止
+foster | v. | 促进，培养
+impose | v. | 强加
+navigate | v. | 找路，通行
+vibrate | v. | 振动
+dense | adj. | 密集的
+imperative | adj. | 必要的，紧急的（It is imperative that…）
+recreational | adj. | 娱乐的，休闲的
+rotten | adj. | 腐烂的
+irrespective | adj. | 不考虑的（irrespective of 不论）
+# 核心词汇
+symbolize | v. | 象征 | Cars and elevators once symbolized…
+walkable | adj. | 适合步行的 | Providing more walkable spaces
+dementia | n. | 痴呆 | Can Learning a Foreign Language Prevent Dementia?
+postpone | v. | 推迟 | preventing or at least postponing…
+forgetfulness | n. | 健忘 | not the same thing as normal forgetfulness
+perceptual | adj. | 感知的 | your other perceptual…
+multitasking | n. | 多任务处理 | better at multitasking
+outreach | n. | 外展服务，向外推广 | community-level outreach
+propagate | v. | 传播 | Propagating their findings…
+plague | v. | 困扰 | crises plaguing society
+wickedness | n. | 邪恶 | witches and wickedness
+splendour | n. | 壮观 | in all their splendour
+misconceived | adj. | 被误解的 | have been generally misconceived
+# 短语搭配
+cannot be overstated | 怎么强调都不过分 | cannot be overstated
+make one's presence felt | 让人感到存在 | Spiders make their presence felt
+irrespective of | 不论，不管
+Alzheimer's disease | 阿尔茨海默病
+# 熟词僻义
+windscreen | 屏风 | （汽车）挡风玻璃 | the numbers hitting windscreens
+! imperative 后的 that 从句用虚拟语气：It is imperative that he (should) be present.
+! cannot be overstated 是褒义的强调，不是“不能夸大”。

@@ -1,0 +1,157 @@
+@ 2026.6 1
+~ 选词填空 | 华盛顿州租金管制立法
+~ 长篇匹配 | 数字游民：边旅行边远程工作的人
+~ 仔细阅读一 | 儿童使用社交媒体该不该限制
+~ 仔细阅读二 | 避税天堂与全球最低企业税
+# 选词填空
+exemption | n. | 豁免（a hardship exemption 困难豁免；tax exemption 免税）
+rehabilitation | n. | 康复；改造（rehabilitation center 康复中心）
+constituent | n. | 选民（议员的 constituents 指选区居民）；组成部分
+anywhere | adv. | 任何地方（常用于否定句：not … anywhere）
+assert | v. | 断言，坚称（assert that…）
+impose | v. | 强加，设定（impose caps / taxes / bans on…）
+notify | v. | 通知（notify sb. that… / notify sb. of sth.）
+enact | v. | 颁布，实施（enact a law / policy）
+determine | v. | 决定（determining who gets… 决定谁得到……）
+presume | v. | 假定，推测（presume that…）
+entail | v. | 牵涉，需要（主语是事物）
+reproach | v. | 责备（reproach sb. for sth.）
+correlated | adj. | 相关的（be correlated with / to）
+devastating | adj. | 毁灭性的（a devastating effect / impact）
+notwithstanding | prep. | 尽管；放句末表示“尽管如此”
+# 核心词汇
+homelessness | n. | 无家可归（问题） | rising homelessness rates
+detrimental | adj. | 有害的 | an even more detrimental effect on…
+nomadic | adj. | 游牧的；nomadically 像游牧民一样地 | in his nomadic journey
+subculture | n. | 亚文化 | the geographically dispersed subculture
+freelance | adj. | 自由职业的 | the growing prevalence of freelance livelihoods
+prevalence | n. | 流行，普遍 | the growing prevalence of…
+expat | n. | 移居国外的人 | a "short-term independent expat"
+enviable | adj. | 令人羡慕的 | his enviable cooking adventures
+instructive | adj. | 有启发的 | far more culturally instructive than…
+cliché | n. | 陈词滥调 | a super cliché
+differentiation | n. | 区分，区别对待 | call for a greater degree of differentiation
+aggravate | v. | 加剧，使恶化 | if aggravated by other factors
+inadvisable | adj. | 不明智的 | unrealistic and inadvisable
+simplistic | adj. | 过于简单化的（贬义） | too simplistic to produce the desired effect
+lenient | adj. | 宽松的 | generous or lenient corporate tax rates
+# 短语搭配
+digital nomad | 数字游民
+sharing economy | 共享经济
+broaden one's vision | 开阔眼界 | enables them to broaden their vision
+divert attention from | 转移对……的注意力 | keen to divert attention from…
+inadequately resourced | 资源不足的 | inadequately resourced schools
+tax haven | 避税天堂 | the use of tax havens
+rein in | 控制，约束 | instead of reining in the use of tax havens
+global minimum corporate tax | 全球最低企业税 | the imposition of a global minimum corporate tax
+# 熟词僻义
+elevate | 抬高（位置） | 提升（价值、水平） | living this way elevates what they're able to offer
+scrap | 碎片，废料（名词） | 废除，取消（动词） | cutting or scrapping corporate taxes
+! correlated 后最常接 with；本题空格后是 to，也成立，但写作时优先用 be correlated with。
+! simplistic（过于简单化的，贬义）≠ simple（简单的）；inadvisable 的 in- 表否定。
+
+@ 2026.6 2
+~ 选词填空 | 金融从业者的人格特质与行为偏差
+~ 长篇匹配 | 植树造林与森林恢复的投资
+~ 仔细阅读一 | 自控力：会越用越少，还是越用越强
+~ 仔细阅读二 | 青少年与智能手机、社交媒体
+# 选词填空
+implications | n. | 影响，可能的后果（常用复数）
+prototypes | n. | 原型，样机
+traits | n. | 特质（personality traits）
+eliminate | v. | 消除
+reassure | v. | 使放心（reassure sb. that…）
+presume | v. | 假定，推测
+maximise | v. | 最大化（英式拼写，美式 maximize）
+behavioural | adj. | 行为的（behavioural biases 行为偏差）
+fragile | adj. | 脆弱的
+global | adj. | 全球的
+prone | adj. | 易于……的（be prone to sth.）
+overlapping | adj. | 重叠的
+underlying | adj. | 潜在的，根本的（underlying causes）
+skeptically | adv. | 怀疑地
+personally | adv. | 亲自；就个人而言
+# 核心词汇
+permeate | v. | 渗透，弥漫 | biases that permeate decision-making at all levels
+overconfident | adj. | 过度自信的 | those who are overconfident and take excessive risks
+degraded | adj. | 退化的 | degraded landscapes
+depleted | adj. | 枯竭的 | depleted soils
+barren | adj. | 贫瘠的，荒芜的 | 17 barren hectares
+biodegradable | adj. | 可生物降解的 | a biodegradable cardboard container
+seedling | n. | 幼苗 | to aid a seedling's first year
+temperate | adj. | 温带的 | dry hills in temperate regions
+desertification | n. | 沙漠化 | rapid desertification
+pasture | n. | 牧场 | on pasture land
+migratory | adj. | 迁徙的 | migratory cougars
+bolster | v. | 加强，支撑 | bolstered as you apply it and persist
+expendable | adj. | 可消耗的 | an expendable resource
+diminish | v. | 减少，减弱 | your self-control diminishes with use
+inhibit | v. | 抑制，阻碍 | inhibits healthy activities
+susceptibility | n. | 易受影响 | susceptibility to criminal conducts
+# 短语搭配
+spurred by | 受……推动 | Spurred by global biodiversity loss…
+sustainably managed | 可持续管理的 | sustainably managed forests
+coexist with | 与……共存 | some crops can coexist with the forest
+exert willpower | 运用意志力 | exert more willpower as you persist
+deep-seated | 根深蒂固的
+# 熟词僻义
+recharge | 充电 | 恢复精力 | you need breaks to recharge
+navigate | 导航 | 应对，处理 | navigating social media use
+! behavioural / maximise / analyse 是英式拼写；作文中英式、美式选一种，全文统一。
+! prone to 中的 to 是介词，后接名词或动名词：be prone to errors / be prone to making mistakes。
+
+@ 2026.6 3
+~ 选词填空 | 个人空间偏好与人格、文化
+~ 长篇匹配 | 尽早教孩子理财
+~ 仔细阅读一 | 艺术家起诉 AI 绘图公司侵权
+~ 仔细阅读二 | 非洲电力短缺与私营供电
+# 选词填空
+buffer | n. | 缓冲（buffer zone 缓冲区，固定搭配）
+demographics | n. | 人口统计特征（常用复数）
+potential | n. | 潜力
+proximity | n. | 邻近（physical proximity）
+statistics | n. | 统计数据
+trait | n. | 特质（personality trait）
+ascertain | v. | 查明，弄清
+crave | v. | 渴望，强烈需要
+entail | v. | 牵涉，需要（主语是事物）
+underlie | v. | 构成……的基础或原因；≠ underline（划线）
+correlated | adj. | 相关的（be correlated with）
+mandated | adj. | 强制的，受托管的
+rigid | adj. | 死板的
+legitimately | adv. | 合法地
+substantially | adv. | 大幅地（differ / vary substantially）
+# 核心词汇
+agreeableness | n. | 宜人性（“大五人格”之一） | scored higher in the ___28___ of agreeableness
+shrewd | adj. | 精明的 | the shrewd saver and the more reckless spender
+irreversible | adj. | 不可逆转的 | some choices are irreversible
+inhibition | n. | 克制，抑制 | teach them inhibition and self-discipline
+instil | v. | 灌输 | start trying to instil good habits
+denomination | n. | 面额 | different denominations of coin
+allege | v. | 声称，指控 | alleging that the text-to-image AI tools…
+infringe | v. | 侵犯 | have infringed the rights of thousands of artists
+foreseeable | adj. | 可预见的 | the foreseeable result
+wrongful | adj. | 不法的 | compensation for the wrongful conduct
+vocalize | v. | 用言语表达 | vocalizing their opposition to AI art
+sidestep | v. | 绕过，回避 | sidestep the labor and art processes
+viable | adj. | 切实可行的 | a viable career path
+subsistence | n. | 生计 | their means of subsistence
+unleash | v. | 释放 | unleash their abilities
+streamline | v. | 简化 | streamlined licensing requirements
+# 短语搭配
+delay satisfaction | 延迟满足 | learn to delay satisfaction
+millennials | 千禧一代 | two-thirds of millennials
+stuffed toys | 毛绒玩具 | her "customers" being her stuffed toys
+cross your fingers | 祈祷好运 | You just have to cross your fingers and hope.
+get to grips with | 开始掌握，着手处理 | getting to grips with her finances early
+rally around | 团结支持 | rallying around the promise of…
+fair use | 合理使用（版权法术语）
+blanket statement | 一概而论的说法 | make a blanket statement about all works
+put a brake on | 给……踩刹车
+# 熟词僻义
+model | 模型，模特（名词） | 示范（动词） | skills which are modelled, discussed and demonstrated by parents
+lever | 杠杆 | 手段 | likely to be influential levers
+breed | 繁殖 | 培养，滋生 | breeding efficient habits
+! strategic（战略的）不要拼成 stragical。
+! catalogue 是“目录”；“被列为”用 be listed as / be classified as。
+! 词性链：prosperity（名词）→ prosperously（副词）；“蓬勃发展”的动词用 thrive / flourish。
