@@ -1,6 +1,8 @@
 # 大学英语六级 · 写作与翻译自学讲义
 
-面向四级水平（或更低）的同学，目标六级 600 分以上。用 LaTeX 编写，编译为 PDF。
+面向四级水平（或更低）的同学，目标六级 600 分以上。用 LaTeX 编写，编译为 PDF，并自动生成网页。
+
+在线阅览：**https://allecshi.github.io/cet6/**　·　PDF：[cet6讲义.pdf](cet6讲义.pdf)
 
 ## 编译
 
@@ -8,7 +10,9 @@
 xelatex -output-directory=.build cet6讲义.tex   # 运行两次，生成目录和交叉引用
 ```
 
-成品：`cet6讲义.pdf`（根目录）。需要 MiKTeX / TeX Live 的 ctex、tcolorbox、tikz、ulem、pifont 宏包，中文字体宋体（SimSun），英文字体 Times New Roman。
+成品：`cet6讲义.pdf`（根目录）。
+
+网页：`python -I tools/build_site.py` 由同一份 TeX 生成 `ch1.html`–`ch9.html`，TikZ 图编译为 `img/figs/*.svg`；`index.html`、`assets/`（样式与脚本，沿用模电讲义的版式）为手写。GitHub Pages 从 `main` 分支根目录发布。需要 MiKTeX / TeX Live 的 ctex、tcolorbox、tikz、ulem、pifont 宏包，中文字体宋体（SimSun），英文字体 Times New Roman。
 
 ## 目录结构
 

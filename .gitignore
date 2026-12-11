@@ -5,5 +5,4 @@ CET6试卷/
 .build/
 __pycache__/
 .tmp/
-assets/
 tools/patch_common.py
