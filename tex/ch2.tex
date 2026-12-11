@@ -1,0 +1,223 @@
+\chapter{句子基本功}
+
+阅卷老师判断 8 分档还是 11 分档，看的是“严重错误”多不多。严重错误几乎都出在句子结构上：一个句子里塞了两个谓语、主语和谓语对不上、把中文语序原样搬过来。这一章不讲语法术语大全，只讲写作和翻译真正用得到的结构，目标是让你写出的每一个句子都\textbf{结构完整、没有严重错误}。
+
+\begin{keybox}[本章学习目标]
+① 认出任何一个句子的主干；② 掌握五种基本句型；③ 用连词、从句、非谓语把两个意思合成一句而不出错；④ 认识十类最常见的扣分错误。
+\end{keybox}
+
+\section{句子 = 主干 + 修饰}
+
+英语句子再长，主干都只有“谁 + 做什么/是什么”。其余部分都是挂在主干上的修饰成分。本讲义的图示统一用下面的颜色：
+
+\legend
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.5mm]
+\node[md] (a) {In recent years,};
+\node[main,right=of a] (b) {more and more young people};
+\node[main,right=of b] (c) {have chosen};
+\node[main,right=of c] (d) {short videos};
+\node[md,right=of d] (e) {as their main source of news.};
+\node[role,below=1mm of a] {状语（时间）};
+\node[role,below=1mm of b] {主语};
+\node[role,below=1mm of c] {谓语};
+\node[role,below=1mm of d] {宾语};
+\node[role,below=1mm of e] {补充说明};
+\end{tikzpicture}
+\end{center}
+
+去掉黄色部分，剩下的 \km{more and more young people have chosen short videos} 仍然是一个完整的句子。这就是检验主干的办法：\textbf{把修饰全部划掉，剩下的部分必须能独立成句}。写完一个长句，先用这个办法检查一遍。
+
+\section{五种基本句型}
+
+英语所有句子都由下面五种句型扩展而来。写作时，每一个长句都应该能还原成其中一种。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{l l X}
+\toprule
+句型 & 结构 & 例句 \\
+\midrule
+① 主谓 & S + V & \en{Times have changed.} \\
+② 主系表 & S + V + P & \en{Digital literacy is essential.}\quad \en{The city becomes more livable.} \\
+③ 主谓宾 & S + V + O & \en{College students should develop practical skills.} \\
+④ 主谓双宾 & S + V + O + O & \en{The internet offers us countless opportunities.} \\
+⑤ 主谓宾补 & S + V + O + C & \en{Technology makes our lives more convenient.} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.5mm]
+\node[main] (a) {Technology}; \node[main,right=of a] (b) {makes};
+\node[main,right=of b] (c) {our lives}; \node[main,right=of c] (d) {more convenient};
+\node[role,below=1mm of a]{主语 S}; \node[role,below=1mm of b]{谓语 V}; \node[role,below=1mm of c]{宾语 O}; \node[role,below=1mm of d]{宾补 C};
+\node[pl,right=8mm of d] (e) {句型⑤：作文里最常用的“使……变得……”};
+\end{tikzpicture}
+\end{center}
+
+\begin{thinkbox}[写作里最好用的三种]
+\begin{itemize}
+\item 句型②（主系表）用来下判断：\en{It is \kmod{widely acknowledged} that \ldots}，\en{This habit is beneficial to \ldots}
+\item 句型③（主谓宾）用来讲做法：\en{Schools should \km{offer} more practical courses.}
+\item 句型⑤（主谓宾补）用来讲影响：\en{Online learning \km{makes} education \km{more accessible}.}\quad \en{\ldots \km{enables} students \km{to learn at their own pace}.}
+\end{itemize}
+\end{thinkbox}
+
+\section{一个句子只能有一个谓语}
+
+这是中国学生最常见的严重错误。中文可以一个逗号接一个逗号地往下说，英语不行：\textbf{两个谓语动词之间必须有连词，或者把其中一个改成非谓语、从句}。
+
+\begin{exbox}[同一个意思的四种正确写法]
+中文：很多学生每天花几个小时刷手机，这影响了他们的学习。
+
+\no\ \kx{Many students spend hours on their phones every day, this affects their study.}（两个谓语 spend、affects 之间只有逗号）
+
+\medskip
+\ok\ ① 并列连词：\en{Many students spend hours on their phones every day, \kl{and} this affects their study.}
+
+\ok\ ② 拆成两句：\en{Many students spend hours on their phones every day. This affects their study.}
+
+\ok\ ③ 定语从句：\en{Many students spend hours on their phones every day, \kc{which affects their study}.}
+
+\ok\ ④ 非谓语：\en{Many students spend hours on their phones every day, \kmod{affecting their study}.}
+\end{exbox}
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.5mm]
+\node[main] (a) {Many students}; \node[main,right=of a] (b) {spend}; \node[main,right=of b] (c) {hours};
+\node[md,right=of c] (d) {on their phones every day,};
+\node[cla,right=of d] (e) {which affects their study.};
+\node[role,below=1mm of a]{主语}; \node[role,below=1mm of b]{唯一的谓语}; \node[role,below=1mm of c]{宾语}; \node[role,below=1mm of d]{状语}; \node[role,below=1mm of e]{从句：自带谓语 affects};
+\end{tikzpicture}
+\end{center}
+
+\begin{keybox}[检查方法]
+数一数句子里有几个“变了形的动词”（带时态的动词，如 is / spend / affects / was / has made）。有两个以上时，看它们之间是否有 and / but / so / which / because / when 等连接词。没有，就是错句。
+\end{keybox}
+
+\section{三类从句}
+
+从句就是“句子里的句子”，靠引导词挂在主句上。写作和翻译里用得最多的是下面三类。
+
+\subsection{定语从句：给名词加说明}
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.5mm]
+\node[main] (a) {Confucius}; \node[main,right=of a] (b) {was}; \node[main,right=of b] (c) {a great educator};
+\node[cla,right=of c] (d) {who founded private schools in ancient China.};
+\draw[st] (d.north) to[bend right=25] (c.north);
+\node[role,below=1mm of d]{修饰前面的 educator};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+\item 人用 \en{who}，物用 \en{which / that}，地点用 \en{where}，时间用 \en{when}。
+\item 前面有逗号时（补充说明）不能用 \en{that}：\en{The Great Wall, \kc{which} stretches for thousands of kilometers, \ldots}
+\item 翻译里，中文“……的”很长时，就把它改成定语从句放在名词后面（第 6 章详讲）。
+\end{itemize}
+
+\subsection{名词性从句：一个句子当名词用}
+
+\begin{itemize}
+\item 主语从句：\en{\kc{What matters most} is persistence.}
+\item 宾语从句：\en{Many people believe \kc{that reading broadens our horizons}.}
+\item 形式主语：\en{It is obvious \kc{that} \ldots}\quad \en{It is \kmod{no exaggeration to say} \kc{that} \ldots}
+\item 同位语从句：\en{There is a growing awareness \kc{that digital skills are essential}.}
+\end{itemize}
+
+\subsection{状语从句：说明时间、原因、条件、让步}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{l l X}
+\toprule
+关系 & 引导词 & 例句 \\
+\midrule
+时间 & when, as, after, once & \en{\kc{Once students enter college}, they need to plan their time.} \\
+原因 & because, since, as & \en{\kc{Since competition is fierce}, students must prepare early.} \\
+条件 & if, as long as, unless & \en{\kc{As long as we persist}, we will succeed.} \\
+让步 & although, while, even if & \en{\kc{Although technology brings convenience}, it also causes problems.} \\
+目的 & so that & \en{Cities build parks \kc{so that residents can relax}.} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{mythbox}
+\en{Although \ldots, \kx{but} \ldots} 和 \en{Because \ldots, \kx{so} \ldots} 都是错的。英语里 although 和 but、because 和 so 只能留一个。
+\end{mythbox}
+
+\section{非谓语：把动作变成修饰}
+
+不想用从句、又要把两个动作放在一个句子里时，把次要的那个动作改成非谓语。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{l l X}
+\toprule
+形式 & 含义 & 例句 \\
+\midrule
+doing & 主动、同时发生 & \en{\kmod{Walking along the river}, visitors can enjoy the night view.} \\
+done & 被动、已完成 & \en{\kmod{Built in the Ming Dynasty}, the bridge is still in use today.} \\
+to do & 目的、将要做 & \en{\kmod{To protect the environment}, the government has taken measures.} \\
+with + 名词 + doing/done & 伴随、原因 & \en{\kmod{With the economy developing rapidly}, people's lives have improved.} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{mythbox}
+非谓语的逻辑主语必须是主句的主语。\kx{Walking along the river, the night view is beautiful.} 错在“夜景”不会散步，改为 \en{Walking along the river, \km{visitors} can enjoy \ldots}
+\end{mythbox}
+
+\section{时态和语态}
+
+\begin{itemize}
+\item \textbf{写作}：以一般现在时为主，讲现象、讲观点都用现在时；讲近年变化用现在完成时（\en{has become}, \en{have changed}）；讲自己的经历用过去时。
+\item \textbf{翻译}：原文讲历史（“始建于”“明朝时”）用一般过去时；讲至今的变化（“近年来”“已经”）用现在完成时；讲现状、特点用一般现在时。一段译文里可能三种时态都有，要逐句判断。
+\item \textbf{被动语态}：中文常省略主语（“被列入”“得到保护”），英语常用被动：\en{The Grand Canal \km{was listed} as a World Heritage Site in 2014.}
+\end{itemize}
+
+\section{十类高频扣分错误}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{l X X}
+\toprule
+错误类型 & 错误示例 & 改正 \\
+\midrule
+① 两个谓语 & \kx{Some people think online learning is convenient, it saves time.} & \en{\ldots is convenient \kl{because} it saves time.} \\
+② 主谓一致 & \kx{The number of students are increasing.} & \en{The number of students \km{is} increasing.} \\
+③ 单复数 & \kx{many student}，\kx{an advice} & \en{many students}，\en{a piece of advice} \\
+④ There be 叠用 & \kx{There are many people think so.} & \en{Many people think so.} \\
+⑤ 缺谓语 & \kx{Reading books very important.} & \en{Reading books \km{is} very important.} \\
+⑥ 连词重复 & \kx{Although \ldots, but \ldots} & 去掉 but \\
+⑦ 词性 & \kx{It is necessary for us to protect environment and develop economic.} & \en{\ldots protect \km{the} environment and develop \km{the economy}.} \\
+⑧ 冠词 & \kx{Internet has changed world.} & \en{\km{The} Internet has changed \km{the} world.} \\
+⑨ 中式搭配 & \kx{learn knowledge}，\kx{improve our level} & \en{acquire knowledge}，\en{improve our skills} \\
+⑩ 时态混乱 & \kx{Last year I join a club and learn a lot.} & \en{Last year I \km{joined} a club and \km{learned} a lot.} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{练习}
+
+下列句子中没有语法错误的一项是（　）。
+\begin{enumerate}[label=(\Alph*)]
+\item Although the task is hard, but we finished it on time.
+\item With the development of technology, our lives have become more convenient.
+\item There are many students choose to study abroad.
+\item The number of cars in cities are rising.
+\end{enumerate}
+
+\begin{answer}
+(B)。(A) although 与 but 重复；(C) There are 与 choose 两个谓语，改为 \en{Many students choose \ldots}；(D) 主语是 the number，谓语用 is。
+\end{answer}
+
+\medskip
+把下列中文译成一个英语句子，分别用“并列连词”“定语从句”“非谓语”三种方法。
+
+中文：大运河始建于春秋时期，是世界上最长的人工河。
+
+\begin{answer}
+① \en{The Grand Canal was first built in the Spring and Autumn Period, \kl{and} it is the longest man-made river in the world.}\\
+② \en{The Grand Canal, \kc{which was first built in the Spring and Autumn Period}, is the longest man-made river in the world.}\\
+③ \en{\kmod{First built in the Spring and Autumn Period}, the Grand Canal is the longest man-made river in the world.}
+\end{answer}

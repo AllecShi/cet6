@@ -1,0 +1,9 @@
+CET6试卷/
+*.mp3
+*.png
+*.jpg
+.build/
+__pycache__/
+.tmp/
+assets/
+tools/patch_common.py

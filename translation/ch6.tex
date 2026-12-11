@@ -1,0 +1,199 @@
+\chapter{翻译：七个核心技巧}
+
+六级翻译考的不是生僻词，而是\textbf{把中文的句子结构换成英语的句子结构}。中文爱用短句、一个逗号接一个逗号，主语常常省略，修饰语全放在名词前面；英语要求每个句子有明确的主谓，修饰语长了就放到名词后面。这一章的七个技巧都在处理这种差异。例句全部取自 2019--2026 年真题原文。
+
+\begin{keybox}[本章学习目标]
+① 掌握“读—切—译—查”四步流程；② 学会为每个中文句子找到英语主干；③ 熟练使用拆分、语序调整、增译、省译、词性转换、被动这六种处理方法；④ 遇到不会的词能绕过去而不丢分。
+\end{keybox}
+
+\section{四步流程}
+
+\begin{center}
+\begin{tikzpicture}[node distance=5mm]
+\node[blkp,text width=2.8cm] (a) {\textbf{① 读}\\通读全段\\判断时态、话题};
+\node[blk,text width=2.8cm,right=of a] (b) {\textbf{② 切}\\按意思切成小句\\每句找主干};
+\node[blk,text width=2.8cm,right=of b] (c) {\textbf{③ 译}\\先译主干\\再挂修饰};
+\node[blkp,text width=2.8cm,right=of c] (d) {\textbf{④ 查}\\谓语、单复数\\时态、拼写};
+\draw[st] (a)--(b); \draw[st] (b)--(c); \draw[st] (c)--(d);
+\end{tikzpicture}
+\end{center}
+
+第②步最关键。一个中文长句往往包含两三个意思，先用斜线切开，再决定每个意思在英语里是独立成句、做从句，还是变成修饰语。
+
+\section{技巧一：找主干}
+
+\textbf{英语句子必须有主语和谓语}。中文的主语常常省略或者藏在句中，翻译前先找出“谁 + 做什么”。
+
+\begin{exbox}[例 1 \src{2024.6 第 1 套}]
+中文：中国的传统婚礼习俗历史悠久。
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.5mm]
+\node[md] (a) {中国的}; \node[main,right=of a] (b) {传统婚礼习俗}; \node[main,right=of b] (c) {历史悠久};
+\node[role,below=1mm of b]{主语}; \node[role,below=1mm of c]{谓语：“有悠久的历史”};
+\node[md,below=10mm of a] (x) {Traditional Chinese}; \node[main,right=of x] (y) {wedding customs}; \node[main,right=of y] (z) {have a long history.};
+\draw[st] (a.south) -- (x.north); \draw[st] (b.south) -- (y.north); \draw[st] (c.south) -- (z.north);
+\end{tikzpicture}
+\end{center}
+
+“历史悠久”是中文的主谓结构，英语里变成谓语 + 宾语 \en{have a long history}。
+\end{exbox}
+
+\begin{thinkbox}[中文没有主语时]
+\begin{itemize}
+\item 补出主语：“要保护传统文化” → \en{\km{We} should protect traditional culture.}
+\item 改为被动：“该运河被列入世界遗产名录” → \en{The canal \km{was listed} as a World Heritage Site.}
+\item 用形式主语：“有必要……” → \en{\km{It is necessary to} \ldots}
+\item 用 there be：“中国有许多……” → \en{\km{There are} many \ldots\ in China.}
+\end{itemize}
+\end{thinkbox}
+
+\section{技巧二：拆分与合并}
+
+中文一个句号可以管很多意思，英语一句话最好只有一个中心。原则是：\textbf{关系紧密的合并，关系松散的拆开}。
+
+\begin{exbox}[例 2 \src{2019.6 第 1 套}]
+中文：在中国，来自不同地区的人可能听不懂对方的方言，/ 但由于汉字有统一的书写形式，/ 他们交流起来几乎没有任何困难。
+
+切开后是三个意思：听不懂方言（转折）→ 原因：书写统一 → 结果：交流无困难。用 but 和 because 把它们串成一个复合句：
+
+\en{In China, people from different regions may not understand each other's dialects, \kl{but} they have almost no difficulty communicating in writing \kc{because Chinese characters share a unified written form}.}
+\end{exbox}
+
+\begin{exbox}[例 3 \src{2024.6 第 1 套}]
+中文：婚礼场地经过精心装饰，以象征喜庆的红色为主色调，摆放着许多祝愿新人幸福的物件。
+
+三个小句的主语都是“婚礼场地”，可以合成一句，次要的部分变成 with 结构：
+
+\en{The wedding venue is \km{elaborately decorated}, \kmod{with red, the color of jubilance, as its main color}, and \km{filled with} many items \kmod{wishing the newlyweds happiness}.}
+\end{exbox}
+
+\section{技巧三：语序调整}
+
+\subsection{长定语后置}
+
+中文把所有修饰语都放在名词前面（“来自不同地区的人”），英语里短的修饰语放前面，\textbf{长的修饰语（介词短语、分词、从句）放到名词后面}。
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.5mm]
+\node[md] (a) {来自不同地区的}; \node[main,right=of a] (b) {人};
+\node[main,below=12mm of a.west,anchor=west] (x) {people}; \node[md,right=of x] (y) {from different regions};
+\draw[mv] (a.south) to[out=-90,in=90] (y.north);
+\draw[mv] (b.south) to[out=-90,in=90] (x.north);
+\node[right=12mm of b,font=\small,align=left,text=ink2] {“……的”很长时，\\把它移到名词后面};
+\end{tikzpicture}
+\end{center}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{X X}
+\toprule
+中文 & 英文 \\
+\midrule
+来自世界各地的游客 & visitors \kmod{from all over the world} \\
+始建于明朝的长城 & the Great Wall, \kc{which was first built in the Ming Dynasty} \\
+象征吉祥的颜色 & a color \kmod{symbolizing good luck} \\
+人们日常生活中使用的物品 & items \kc{(that) people use in daily life} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{状语的位置}
+
+中文常把时间、地点、方式、原因放在句子中间；英语一般放在\textbf{句首或句末}，不要夹在主语和谓语之间。
+
+\begin{itemize}
+\item 中文：许多年轻人如今依然钟情于传统的中式婚礼。
+\item 英文：\en{\kmod{Today}, many young people \km{are still fond of} traditional Chinese weddings.}
+\end{itemize}
+
+\subsection{先主干、后背景}
+
+中文习惯“先背景、后结论”，英语习惯“先结论、后背景”。翻译“随着……，……”“为了……，……”“由于……，……”时，两种语序都可以，但主干要清楚。
+
+\section{技巧四：增译}
+
+为了让英语句子完整，需要补上中文里省略的成分：
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{l X X}
+\toprule
+补什么 & 中文 & 英文 \\
+\midrule
+主语 & 要拜天地，拜父母 & \en{\km{The couple} bow to Heaven and Earth and to their parents.} \\
+连接词 & 历史悠久，影响深远 & \en{has a long history \kl{and} far-reaching influence} \\
+冠词、代词 & 汉语是世界上\ldots & \en{Chinese is \km{the} language \ldots} \\
+文化解释 & 粽子 & \en{zongzi, \kmod{a pyramid-shaped dumpling made of glutinous rice}} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{技巧五：省译}
+
+中文有些词只起强调或归类作用，直译反而啰嗦：
+
+\begin{itemize}
+\item 范畴词：“环境污染问题” → \en{environmental pollution}（不要译 \kx{problem}）；“交通拥堵现象” → \en{traffic congestion}
+\item 虚化的动词：“进行研究” → \en{study}；“加以保护” → \en{protect}
+\item 重复：“越来越多的人开始学习汉语，学习汉语的人数……” → 第二次用 \en{the number} 或代词指代
+\item 夸张的修饰：“大力发展”“积极推进” → \en{develop}、\en{promote} 即可，最多加 \en{vigorously}
+\end{itemize}
+
+\section{技巧六：词性转换}
+
+中文动词多，英语名词、介词多。一句中文里有好几个动词时，把次要的动词转成名词或介词短语：
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{X X}
+\toprule
+中文（动词） & 英文（名词 / 介词） \\
+\midrule
+随着中国经济\km{快速增长} & \en{\kmod{with} the \km{rapid growth} of China's economy} \\
+汉语对\km{团结}中华民族发挥了重要作用 & \en{Chinese has played an important role in the \km{unity} of the Chinese nation.} \\
+\km{为了}方便游客 & \en{\kmod{for} the convenience of tourists} \\
+人们越来越\km{重视}健康 & \en{People are attaching \km{growing importance} to health.} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{技巧七：被动语态与无主句}
+
+中文的“被”字用得少，很多被动意思靠语境表达；英语介绍历史、文物、制度时大量使用被动。
+
+\begin{itemize}
+\item “……被誉为……” → \en{\ldots\ is known as \ldots}
+\item “……于 1987 年列入世界遗产名录” → \en{\ldots\ was inscribed on the World Heritage List in 1987.}
+\item “如今已得到广泛应用” → \en{\ldots\ has been widely used today.}
+\item 无主句“应当采取措施……” → \en{Measures should be taken to \ldots}
+\end{itemize}
+
+\section{不会的词怎么办}
+
+考场上一定会遇到不会的词。整句空着才是最大的失分，换个说法几乎不扣分。
+
+\begin{center}
+\begin{tikzpicture}[node distance=5mm]
+\node[blkp,text width=3cm] (a) {不会的词\\如“隆重”};
+\node[blk,text width=3.2cm,right=of a] (b) {① 换近义的简单词\\grand / formal};
+\node[blk,text width=3.2cm,right=of b] (c) {② 用上位词\\“宣纸” → paper};
+\node[blk,text width=3.2cm,right=of c] (d) {③ 解释它的功能\\a kind of \ldots\ used for \ldots};
+\draw[st] (a)--(b); \draw[st] (b)--(c); \draw[st] (c)--(d);
+\end{tikzpicture}
+\end{center}
+
+题目括号里给出的英文（如“喜庆(jubilance)”“拜天地(bow to Heaven and Earth)”）一定要照抄进译文，拼写不能错。
+
+\section{练习}
+
+下列译文中，处理“来自世界各地的游客纷纷前来参观”最恰当的一项是（　）。
+\begin{enumerate}[label=(\Alph*)]
+\item From all over the world tourists come to visit one after another.
+\item Tourists from all over the world come to visit.
+\item The world's every place tourists come here to visit it.
+\item There are tourists come from all over the world to visit.
+\end{enumerate}
+\begin{answer}
+(B)。(A) 语序生硬；(C) 中式结构，\en{the world's every place} 不成立；(D) there are 与 come 两个谓语。“纷纷”是强调词，可以省译。
+\end{answer}

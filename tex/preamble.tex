@@ -1,0 +1,105 @@
+% ============ 六级写作与翻译讲义 · 导言区 ============
+\usepackage[a4paper,top=2.3cm,bottom=2.3cm,left=2.3cm,right=2.3cm,headheight=14pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setCJKmainfont[AutoFakeBold=2.5,AutoFakeSlant=0.2]{SimSun}
+\setCJKsansfont[AutoFakeBold=2.5]{SimSun}
+\setCJKmonofont[AutoFakeBold=2.5]{SimSun}
+\setsansfont{Times New Roman}
+\ctexset{
+  chapter={format=\centering\huge\bfseries, name={第,章}, number=\arabic{chapter}, beforeskip=10pt, afterskip=18pt},
+  section={format=\Large\bfseries\raggedright},
+  subsection={format=\large\bfseries\raggedright},
+}
+\linespread{1.32}
+\setlength{\parskip}{3pt}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,shapes.misc,decorations.pathreplacing}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs,tabularx,longtable,array,multirow,makecell}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=2em,itemsep=2pt}
+\usepackage{fancyhdr}
+\usepackage{pifont}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{bookmark}
+
+% ---------- 颜色约定（第 2 章第一次出现时给出图例） ----------
+\definecolor{acc}{HTML}{0F6E66}     % 主干：主语 / 谓语 / 宾语
+\definecolor{accs}{HTML}{E0F1EE}
+\definecolor{mod}{HTML}{A95606}     % 修饰成分：定语 / 状语 / 非谓语
+\definecolor{mods}{HTML}{FFF4DC}
+\definecolor{cl}{HTML}{2459D6}      % 从句
+\definecolor{cls}{HTML}{E4ECFB}
+\definecolor{lk}{HTML}{6B46C1}      % 连接词
+\definecolor{lks}{HTML}{F1ECFB}
+\definecolor{bad}{HTML}{C2362B}     % 错误 / 语序调整
+\definecolor{bads}{HTML}{FBE8E4}
+\definecolor{good}{HTML}{17803D}
+\definecolor{ink2}{HTML}{55514A}
+\definecolor{mut}{HTML}{7D786F}
+\definecolor{paper}{HTML}{F6F4EF}
+
+\newcommand{\km}[1]{\textcolor{acc}{\textbf{#1}}}   % 主干
+\newcommand{\kmod}[1]{\textcolor{mod}{\textbf{#1}}} % 修饰
+\newcommand{\kc}[1]{\textcolor{cl}{\textbf{#1}}}    % 从句
+\newcommand{\kl}[1]{\textcolor{lk}{\textbf{#1}}}    % 连接词
+\newcommand{\kx}[1]{\textcolor{bad}{#1}}            % 错误
+\newcommand{\ok}{\textcolor{good}{\ding{51}}}
+\newcommand{\no}{\textcolor{bad}{\ding{55}}}
+\usepackage[normalem]{ulem}
+\newcommand{\up}[1]{{\color{acc}\uline{#1}}}      % 升级处：青绿色下划线，可跨行
+\newcommand{\blank}[1][3em]{\underline{\hspace{#1}}}
+\newcommand{\en}[1]{\textit{#1}}
+\newcommand{\src}[1]{\textcolor{mut}{\small［#1］}}
+
+% ---------- 盒子 ----------
+\tcbset{base/.style={enhanced,breakable,boxrule=0.6pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\bfseries}}
+\newtcolorbox{keybox}[1][]{base,colback=accs,colframe=acc,title={#1}}
+\newtcolorbox{mythbox}[1][常见误区]{base,colback=bads,colframe=bad,title={#1}}
+\newtcolorbox{thinkbox}[1][]{base,colback=lks,colframe=lk,title={#1}}
+\newtcolorbox{promptbox}[1][]{base,colback=white,colframe=mut,borderline={0.4pt}{0pt}{mut,dashed},boxrule=0pt,title={#1},coltitle=black,colbacktitle=paper}
+\newtcolorbox{zhbox}[1][]{base,colback=paper,colframe=paper,title={#1},coltitle=ink2,colbacktitle=paper}
+\newtcolorbox{essay}[1][]{base,colback=white,colframe=acc,leftrule=3pt,boxrule=0.4pt,title={#1},colbacktitle=accs,coltitle=acc,fontupper=\linespread{1.45}\selectfont,before upper={\setlength{\parindent}{2em}}}
+\newtcolorbox{essaylite}[1][]{base,colback=white,colframe=mut,leftrule=3pt,boxrule=0.4pt,title={#1},colbacktitle=paper,coltitle=ink2,fontupper=\linespread{1.45}\selectfont,before upper={\setlength{\parindent}{2em}}}
+\newtcolorbox{exbox}[1][]{base,colback=white,colframe=ink2,title={#1},colbacktitle=paper,coltitle=black}
+\newtcolorbox{answer}[1][参考答案]{base,colback=white,colframe=good,boxrule=0.4pt,leftrule=3pt,title={#1},colbacktitle=white,coltitle=good,fontupper=\linespread{1.4}\selectfont,before upper={\let\en\textup}}
+
+% ---------- TikZ：语言图示 ----------
+\tikzset{
+  ch/.style={draw,rounded corners=3pt,inner sep=3.5pt,minimum height=17pt,font=\small,line width=0.6pt},
+  main/.style={ch,draw=acc,fill=accs},
+  md/.style={ch,draw=mod,fill=mods},
+  cla/.style={ch,draw=cl,fill=cls},
+  lnk/.style={ch,draw=lk,fill=white,dashed},
+  pl/.style={ch,draw=mut!60,fill=paper},
+  role/.style={font=\scriptsize,text=ink2},
+  mv/.style={-{Stealth[length=5pt]},bad,line width=0.8pt},
+  st/.style={-{Stealth[length=5pt]},mut,line width=0.6pt},
+  blk/.style={draw=acc,fill=accs,rounded corners=3pt,align=flush center,inner sep=5pt,font=\small},
+  blkp/.style={draw=mut!70,fill=paper,rounded corners=3pt,align=flush center,inner sep=5pt,font=\small},
+}
+% 图例
+\newcommand{\legend}{%
+  \begin{center}\small
+  \tikz[baseline=-3pt]\node[main]{主干};\ 主语·谓语·宾语/表语\quad
+  \tikz[baseline=-3pt]\node[md]{修饰};\ 定语·状语·非谓语\quad
+  \tikz[baseline=-3pt]\node[cla]{从句};\quad
+  \tikz[baseline=-3pt]\node[lnk]{连接};\ 连接词\quad
+  \tikz[baseline=-3pt]\draw[mv](0,0)--(0.6,0);\ 语序调整
+  \end{center}}
+
+% ---------- 页眉页脚 ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{mut}大学英语六级 · 写作与翻译自学讲义}
+\fancyhead[R]{\small\color{mut}\leftmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% 带圈数字、箭头等交给宋体；表格 X 列左对齐（英文例句不拉伸词距）
+\xeCJKDeclareCharClass{CJK}{"2460 -> "24FF}
+\renewcommand\tabularxcolumn[1]{>{\raggedright\arraybackslash}p{#1}}
