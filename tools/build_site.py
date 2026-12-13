@@ -258,6 +258,7 @@ PAGE = '''<!doctype html>
 <title>{title} · 六级讲义</title>
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/style.css?v={ver}">
+<link rel="stylesheet" href="assets/study.css?v=20261214c">
 </head>
 <body>
 <div class="layout">
@@ -272,6 +273,8 @@ PAGE = '''<!doctype html>
 <script src="assets/katex/auto-render.min.js"></script>
 <script src="assets/common.js?v={ver}"></script>
 <script>initPage({n});</script>
+<script src="assets/lessons.js?v=20261214c"></script>
+<script src="assets/study.js?v=20261214c"></script>
 </body>
 </html>
 '''
